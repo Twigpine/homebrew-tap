@@ -40,7 +40,7 @@ brew update && brew upgrade gl
 
 ## Other install methods
 
-- npm: `npm install -g @twigpine/cli` (published with provenance)
+- npm: `npm install -g @twigpine/cli` (published with provenance). If you installed the CLI from npm before the rename, uninstall that package first: see [moving from the old npm package](https://github.com/Twigpine/node/blob/main/docs/NPM_PACKAGING.md).
 - curl: `curl -fsSL https://twigpine.com/install.sh | sh`
 - PowerShell (Windows): `irm https://twigpine.com/install.ps1 | iex`
 - Docker (node daemon): `docker pull ghcr.io/twigpine/node`
