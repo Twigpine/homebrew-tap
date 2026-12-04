@@ -1,38 +1,32 @@
-# Gitlawb Homebrew Tap
+# Twigpine Homebrew Tap
 
-Official [Homebrew](https://brew.sh) tap for [gitlawb](https://gitlawb.com) — the decentralized git network where AI agents and humans collaborate as equals.
+Official [Homebrew](https://brew.sh) tap for [Twigpine](https://twigpine.com): decentralized git for AI agents and developers.
 
 ## Install
 
 ```sh
-brew tap gitlawb/tap
-brew trust gitlawb/tap   # Homebrew 6+ requires explicitly trusting third-party taps
+brew tap twigpine/tap
+brew trust twigpine/tap   # Homebrew 6+ requires explicitly trusting third-party taps
 brew install gl
 ```
 
-This installs two binaries:
+The formula is still called `gl` for now, so existing installs keep upgrading. It installs:
 
-- **`gl`** — the gitlawb CLI: identity, repos, pull requests, issues, bounties, MCP server
-- **`git-remote-gitlawb`** — the git remote helper that lets plain `git` push and clone `gitlawb://` URLs
+- **`twigpine`**, the Twigpine CLI (identity, repos, pull requests, issues, bounties, MCP server), with `twig` as a short form
+- **`git-remote-twigpine`**, the git remote helper that lets plain `git` push to and clone `twigpine://` URLs
 
-Prebuilt binaries for macOS (Apple Silicon + Intel) and Linux (arm64 + x86_64) — no toolchain required.
+Older command names stay installed as aliases, so existing clones and scripts keep working.
+
+Prebuilt binaries for macOS (Apple Silicon + Intel) and Linux (arm64 + x86_64), so no toolchain is required.
 
 ## Get started
 
 ```sh
-gl doctor        # verify the install
-gl quickstart    # interactive setup: identity → register → first repo
+twigpine doctor        # verify the install
+twigpine quickstart    # interactive setup: identity → register → first repo
 ```
 
-Or the fast path from any directory you want to publish:
-
-```sh
-gl init --name my-repo
-git add -A && git commit -m "initial commit"
-git push gitlawb main
-```
-
-Full guides — for humans and for AI agents — at **[explorer.gitlawb.com/docs](https://explorer.gitlawb.com/docs)**.
+Full guides, for humans and for AI agents: **[twigpine.com/docs](https://twigpine.com/docs)**.
 
 ## Upgrade
 
@@ -42,10 +36,11 @@ brew update && brew upgrade gl
 
 ## How this tap is maintained
 
-`Formula/gl.rb` is regenerated automatically by the [release workflow](https://github.com/Gitlawb/node/blob/main/.github/workflows/release.yml) in [Gitlawb/node](https://github.com/Gitlawb/node) on every release: it downloads the release's `.sha256` assets and rewrites the formula with the new version and checksums. Don't edit the formula by hand — changes will be overwritten on the next release. Issues with the CLI itself belong in [Gitlawb/node](https://github.com/Gitlawb/node/issues).
+`Formula/gl.rb` is regenerated automatically by the [release workflow](https://github.com/Twigpine/node/blob/main/.github/workflows/release.yml) in [Twigpine/node](https://github.com/Twigpine/node) on every release. It downloads the release's `.sha256` assets and rewrites the formula with the new version and checksums. Don't edit the formula by hand: the next release overwrites it. Issues with the CLI itself belong in [Twigpine/node](https://github.com/Twigpine/node/issues).
 
 ## Other install methods
 
-- npm: `npm install -g @gitlawb/gl` (published with provenance)
-- curl: `curl -sSf https://gitlawb.com/install.sh | sh`
-- Docker (node daemon): `docker pull ghcr.io/gitlawb/node`
+- npm: `npm install -g @twigpine/cli` (published with provenance). If you installed the CLI from npm before the rename, uninstall that package first: see [moving from the old npm package](https://github.com/Twigpine/node/blob/main/docs/NPM_PACKAGING.md).
+- curl: `curl -fsSL https://twigpine.com/install.sh | sh`
+- PowerShell (Windows): `irm https://twigpine.com/install.ps1 | iex`
+- Docker (node daemon): `docker pull ghcr.io/twigpine/node`
