@@ -1,28 +1,28 @@
 class Gl < Formula
   desc "Twigpine CLI — decentralized git for AI agents and developers"
   homepage "https://twigpine.com"
-  version "0.8.1"
+  version "0.9.0"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Twigpine/node/releases/download/v0.8.1/twigpine-node-0.8.1-aarch64-apple-darwin.tar.gz"
-      sha256 "4ad8d2e09b279b603e298d17de52cfc87eaf559715b26c2ac09b5be4b829338b"
+      url "https://github.com/Twigpine/node/releases/download/v0.9.0/twigpine-node-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7570c431bde0a08fc35264ec37172966b6fdaf964d77fc46e81732f17c5c94ac"
     end
     on_intel do
-      url "https://github.com/Twigpine/node/releases/download/v0.8.1/twigpine-node-0.8.1-x86_64-apple-darwin.tar.gz"
-      sha256 "79fe903f2181a564cc9f6f5f7129669f4f0ca312a2166d23fc8fe2403db21822"
+      url "https://github.com/Twigpine/node/releases/download/v0.9.0/twigpine-node-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0cc321a4defef67fdd5510fdfddea18f4f573de8eca0727601c27d53221888bc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Twigpine/node/releases/download/v0.8.1/twigpine-node-0.8.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f12fa455f419a2c9fe027ba9a9939362edc6ced57a1eb3356a62fba2feba3360"
+      url "https://github.com/Twigpine/node/releases/download/v0.9.0/twigpine-node-0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9614b89fa47e83fa2e2ec16e32fa58612de4689d17dda0de8570ee5a210854ba"
     end
     on_intel do
-      url "https://github.com/Twigpine/node/releases/download/v0.8.1/twigpine-node-0.8.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ff611d5dc75af8f09c677b53f7a3ea32638f08999b6a66c980a2766d19567861"
+      url "https://github.com/Twigpine/node/releases/download/v0.9.0/twigpine-node-0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9c42889c4a65a89928205bac062847515cd8b323de95354eac10ce6c0a76df8e"
     end
   end
 
